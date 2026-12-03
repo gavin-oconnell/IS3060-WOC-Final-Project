@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===================== META & LIBRARIES ===================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accounts Payable | Invoice Tracker</title>
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- ===================== CUSTOM STYLES ===================== -->
+  <style>
+    :root {
+      --brand: #1f4e79;
+      --brand-light: #e8f0f8;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      color: #2b2b2b;
+      padding-top: 56px; /* offset for fixed navbar */
+    }
+
+    html { scroll-behavior: smooth; }
+    section { scroll-margin-top: 70px; }
+
+    .navbar { background-color: var(--brand); }
+
+    /* v2 CHANGE: shorter, tighter hero (explanatory paragraph removed) */
+    .hero {
+      background: linear-gradient(135deg, var(--brand) 0%, #2c6aa0 100%);
+      color: #fff;
+      padding: 40px 0 32px;
+    }
+
+    .section-title { color: var(--brand); font-weight: 700; margin-bottom: 1rem; }
+
+    .step-card {
+      border: none;
+      border-top: 4px solid var(--brand);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      height: 100%;
+    }
+    .step-num {
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      background: var(--brand-light);
+      color: var(--brand);
+      font-weight: 700;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+
+    .stat-card { border: none; background: rgba(255, 255, 255, 0.12); color: #fff; }
+    .stat-card .fs-3 { font-weight: 700; }
+
+    .bg-soft { background-color: #f6f8fb; }
+
+    /* NEW (v2): overdue rows get a red left edge so they stand out in the date-sorted list */
+    tr.overdue td:first-child { box-shadow: inset 4px 0 0 #dc3545; }
+
+    footer { background-color: #14324f; color: #cfd8e3; }
+    footer a { color: #cfd8e3; text-decoration: none; }
+    footer a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#home">
+        <i class="bi bi-receipt-cutoff me-1"></i> Accounts Payable
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#invoices">Invoices</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / SUMMARY ===================== -->
+  <!-- v2 CHANGE (Improvement 1): the long explanation was removed. The hero now
+       gives the page title and the four summary figures trained users check first. -->
+  <header id="home" class="hero">
+    <div class="container">
+      <p class="text-uppercase small fw-semibold opacity-75 mb-1">Accounting Department</p>
+      <h1 class="h2 fw-bold mb-3">Invoice Approval &amp; Payment Tracker</h1>
+      <div class="row g-3 text-center">
+        <div class="col-6 col-md-3">
+          <div class="card stat-card p-2">
+            <div class="fs-3" id="statPending">0</div>
+            <small>Awaiting Approval</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card stat-card p-2">
+            <div class="fs-3" id="statApproved">0</div>
+            <small>Approved, Unpaid</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card stat-card p-2">
+            <div class="fs-3" id="statOverdue">0</div>
+            <small>Overdue</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card stat-card p-2">
+            <div class="fs-3" id="statOutstanding">$0</div>
+            <small>Outstanding Total</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== INVOICE QUEUE ===================== -->
+  <!-- v2 CHANGE: the invoice list moved up to be the first section, since it is
+       what users work in every day. -->
+  <section id="invoices" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Invoice Queue</h2>
+
+      <div class="card shadow-sm">
+        <div class="card-body">
+
+          <!-- NEW (v2, Improvement 2): two separate controls.
+               "Status" picks WHICH invoices show; "Sort by" picks the ORDER.
+               They work together, e.g. Pending + Highest amount. -->
+          <div class="row g-2 align-items-end mb-3">
+            <div class="col-6 col-md-3">
+              <label for="statusFilter" class="form-label small mb-1">Status</label>
+              <select id="statusFilter" class="form-select form-select-sm">
+                <option value="All">All</option>
+                <option value="Pending">Pending</option>
+                <option value="Approved">Approved</option>
+                <option value="Rejected">Rejected</option>
+                <option value="Paid">Paid</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3">
+              <label for="sortBy" class="form-label small mb-1">Sort by</label>
+              <select id="sortBy" class="form-select form-select-sm">
+                <!-- Default: soonest due date first -->
+                <option value="dueAsc" selected>Due date (soonest)</option>
+                <option value="dueDesc">Due date (latest)</option>
+                <option value="amountDesc">Amount (highest)</option>
+                <option value="amountAsc">Amount (lowest)</option>
+              </select>
+            </div>
+            <!-- NEW (v2): live count and total for whatever is currently shown -->
+            <div class="col-md-6 text-md-end small text-muted" id="resultSummary"></div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>Invoice #</th>
+                  <th>Vendor</th>
+                  <th class="text-end">Amount</th>
+                  <th>Due Date</th>
+                  <th>Approver</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="invoiceTable">
+                <!-- Rows generated by JavaScript -->
+              </tbody>
+            </table>
+          </div>
+          <p class="small text-muted mt-2 mb-0">
+            <span class="badge bg-danger">Overdue</span> = past due and not yet paid.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS & UPDATES ===================== -->
+  <!-- Kept from v1: workflow steps, approval limits, and current updates.
+       v2 CHANGE (Improvement 1): "Who Uses It" and "Why It Matters" removed;
+       step descriptions shortened to a single line each. -->
+  <section id="about" class="py-5 bg-soft">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Workflow + approval limits -->
+        <div class="col-lg-7">
+          <h2 class="section-title">Process</h2>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="card step-card p-3">
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="step-num">1</span><h6 class="fw-bold mb-0">Receive &amp; Log</h6>
+                </div>
+                <p class="small mb-0">Enter vendor, invoice #, amount, due date, and PO #.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card step-card p-3">
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="step-num">2</span><h6 class="fw-bold mb-0">Match &amp; Verify</h6>
+                </div>
+                <p class="small mb-0">Three-way match: invoice, PO, receiving record.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card step-card p-3">
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="step-num">3</span><h6 class="fw-bold mb-0">Approve</h6>
+                </div>
+                <p class="small mb-0">Approver signs off per the limits below.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card step-card p-3">
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="step-num">4</span><h6 class="fw-bold mb-0">Schedule &amp; Pay</h6>
+                </div>
+                <p class="small mb-0">Add to next payment run; mark paid with reference.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Approval limits (kept from v1, shown as a compact table) -->
+          <table class="table table-sm table-bordered bg-white mt-3 mb-0">
+            <thead class="table-light">
+              <tr><th>Invoice amount</th><th>Approver</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Up to $5,000</td><td>Department Manager</td></tr>
+              <tr><td>$5,000 – $25,000</td><td>Controller</td></tr>
+              <tr><td>Over $25,000</td><td>CFO</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Current updates (kept from v1) -->
+        <div class="col-lg-5" id="updates">
+          <h2 class="section-title">Current Updates</h2>
+          <div class="list-group shadow-sm">
+            <div class="list-group-item">
+              <small class="text-muted">Oct 27, 2026</small>
+              <h6 class="mb-1">Month-end cutoff</h6>
+              <p class="small mb-0">Approve by <strong>Oct 30, 3:00 PM</strong> for October's final payment run.</p>
+            </div>
+            <div class="list-group-item">
+              <small class="text-muted">Oct 20, 2026</small>
+              <h6 class="mb-1">Approvals in tracker only</h6>
+              <p class="small mb-0">Email approvals are no longer accepted.</p>
+            </div>
+            <div class="list-group-item">
+              <small class="text-muted">Oct 13, 2026</small>
+              <h6 class="mb-1">Payment runs</h6>
+              <p class="small mb-0">Every <strong>Tuesday and Friday</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <!-- Kept from v1, with the intro text trimmed -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Contact AP</h2>
+      <div class="row g-4">
+        <div class="col-md-5">
+          <p class="mb-2"><i class="bi bi-envelope-fill me-2 text-primary"></i>ap@company.com</p>
+          <p class="mb-2"><i class="bi bi-telephone-fill me-2 text-primary"></i>(801) 555-0142</p>
+          <p class="mb-2"><i class="bi bi-geo-alt-fill me-2 text-primary"></i>Finance Office, 3rd Floor</p>
+          <p class="mb-0"><i class="bi bi-clock-fill me-2 text-primary"></i>Mon–Fri, 8:00 AM – 5:00 PM</p>
+        </div>
+        <div class="col-md-7">
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-sm-6">
+                <label for="invoiceRef" class="form-label">Invoice # (optional)</label>
+                <input type="text" class="form-control" id="invoiceRef" placeholder="e.g., INV-10458">
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="2" required></textarea>
+                <div class="invalid-feedback">Please enter a message.</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary">Send</button>
+              </div>
+            </div>
+          </form>
+          <div id="formSuccess" class="alert alert-success mt-3 d-none">
+            Question recorded. AP will respond within one business day.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="py-4">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <strong class="text-white">Accounting Department — Accounts Payable</strong><br>
+          <small>ap@company.com · (801) 555-0142</small>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <a href="#" class="me-3" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+          <a href="#" class="me-3" aria-label="Microsoft Teams"><i class="bi bi-microsoft-teams fs-5"></i></a>
+          <a href="mailto:ap@company.com" aria-label="Email"><i class="bi bi-envelope-fill fs-5"></i></a>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center small mb-0">&copy; <span id="year"></span> Accounting Department. Internal use only.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ===================== CLIENT-SIDE JAVASCRIPT ===================== -->
+  <script>
+    // ---- Sample invoice data (same as v1) ----
+    const invoices = [
+      { id: "INV-10452", vendor: "Office Depot",         amount: 1284.50,  due: "2026-11-02", approver: "J. Martinez (Dept. Mgr)", status: "Pending"  },
+      { id: "INV-10453", vendor: "Rocky Mountain Power", amount: 6420.00,  due: "2026-11-05", approver: "L. Chen (Controller)",    status: "Approved" },
+      { id: "INV-10454", vendor: "Dell Technologies",    amount: 28950.00, due: "2026-11-10", approver: "R. Patel (CFO)",          status: "Pending"  },
+      { id: "INV-10455", vendor: "Cintas Corporation",   amount: 845.75,   due: "2026-10-28", approver: "J. Martinez (Dept. Mgr)", status: "Paid"     },
+      { id: "INV-10456", vendor: "Grainger Industrial",  amount: 3175.20,  due: "2026-11-04", approver: "A. Brooks (Dept. Mgr)",   status: "Approved" },
+      { id: "INV-10457", vendor: "ADP Payroll Services", amount: 12600.00, due: "2026-10-25", approver: "L. Chen (Controller)",    status: "Paid"     },
+      { id: "INV-10458", vendor: "Staples Business",     amount: 512.30,   due: "2026-11-08", approver: "A. Brooks (Dept. Mgr)",   status: "Rejected" },
+      { id: "INV-10459", vendor: "Comcast Business",     amount: 389.99,   due: "2026-11-01", approver: "J. Martinez (Dept. Mgr)", status: "Pending"  },
+      { id: "INV-10460", vendor: "Uline",                amount: 2210.40,  due: "2026-10-27", approver: "A. Brooks (Dept. Mgr)",   status: "Pending"  }
+    ];
+
+    const badgeClass = {
+      Pending: "bg-warning text-dark",
+      Approved: "bg-primary",
+      Paid: "bg-success",
+      Rejected: "bg-danger"
+    };
+
+    // Helpers
+    const money = n => n.toLocaleString("en-US", { style: "currency", currency: "USD" });
+    const toDate = s => new Date(s + "T00:00:00");
+    const niceDate = s => toDate(s).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+
+    // NEW (v2): an invoice is overdue if its due date has passed and it isn't paid or rejected
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const isOverdue = inv => toDate(inv.due) < today && (inv.status === "Pending" || inv.status === "Approved");
+
+    // NEW (v2, Improvement 2): sorting rules for the "Sort by" dropdown
+    const sorters = {
+      dueAsc:     (a, b) => toDate(a.due) - toDate(b.due),
+      dueDesc:    (a, b) => toDate(b.due) - toDate(a.due),
+      amountDesc: (a, b) => b.amount - a.amount,
+      amountAsc:  (a, b) => a.amount - b.amount
+    };
+
+    // ---- Render the table: filter by status, then sort ----
+    function renderTable() {
+      const status = document.getElementById("statusFilter").value;
+      const sortKey = document.getElementById("sortBy").value;
+
+      const list = invoices
+        .filter(inv => status === "All" || inv.status === status)
+        .sort(sorters[sortKey]);
+
+      document.getElementById("invoiceTable").innerHTML = list.length
+        ? list.map(inv => `
+            <tr class="${isOverdue(inv) ? "overdue" : ""}">
+              <td class="fw-semibold">${inv.id}</td>
+              <td>${inv.vendor}</td>
+              <td class="text-end">${money(inv.amount)}</td>
+              <td>${niceDate(inv.due)}${isOverdue(inv) ? ' <span class="badge bg-danger ms-1">Overdue</span>' : ""}</td>
+              <td class="small">${inv.approver}</td>
+              <td><span class="badge ${badgeClass[inv.status]}">${inv.status}</span></td>
+            </tr>`).join("")
+        : `<tr><td colspan="6" class="text-center text-muted">No invoices with this status.</td></tr>`;
+
+      // NEW (v2): count and total of the invoices currently shown
+      const total = list.reduce((sum, i) => sum + i.amount, 0);
+      document.getElementById("resultSummary").textContent =
+        `Showing ${list.length} invoice${list.length === 1 ? "" : "s"} · ${money(total)}`;
+    }
+
+    // ---- Summary figures in the hero ----
+    function renderStats() {
+      const count = s => invoices.filter(i => i.status === s).length;
+      const outstanding = invoices
+        .filter(i => i.status === "Pending" || i.status === "Approved")
+        .reduce((sum, i) => sum + i.amount, 0);
+      document.getElementById("statPending").textContent = count("Pending");
+      document.getElementById("statApproved").textContent = count("Approved");
+      document.getElementById("statOverdue").textContent = invoices.filter(isOverdue).length;
+      document.getElementById("statOutstanding").textContent = "$" + Math.round(outstanding / 1000) + "K";
+    }
+
+    // NEW (v2): both dropdowns re-render the table immediately
+    document.getElementById("statusFilter").addEventListener("change", renderTable);
+    document.getElementById("sortBy").addEventListener("change", renderTable);
+
+    // ---- Contact form validation (no data is sent) ----
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!this.checkValidity()) {
+        this.classList.add("was-validated");
+        return;
+      }
+      document.getElementById("formSuccess").classList.remove("d-none");
+      this.reset();
+      this.classList.remove("was-validated");
+    });
+
+    // ---- Collapse mobile menu after tapping a link ----
+    document.querySelectorAll("#mainNav .nav-link").forEach(link => {
+      link.addEventListener("click", () => {
+        const nav = document.getElementById("mainNav");
+        if (nav.classList.contains("show")) bootstrap.Collapse.getOrCreateInstance(nav).hide();
+      });
+    });
+
+    // ---- Initial render ----
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderStats();
+    renderTable();
+  </script>
+</body>
+</html>
