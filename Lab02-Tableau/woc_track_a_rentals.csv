@@ -1,0 +1,501 @@
+Rental_ID,Location,Equipment_Category,Checkout_Date,Duration_Days,Return_Status,Double_Booked_Error,Rented_While_Damaged_Error
+RNT-1000,Park City,Mountain Bike,1/7/2026,3,Returned Clean,No,No
+RNT-1001,Downtown SLC,Road Bike,1/27/2026,5,Returned Damaged,No,Yes
+RNT-1002,Downtown SLC,Tent,4/19/2026,1,Returned Clean,No,No
+RNT-1003,Downtown SLC,Mountain Bike,2/25/2026,2,Returned Clean,No,No
+RNT-1004,Park City,Tent,1/7/2026,5,Returned Clean,No,No
+RNT-1005,Downtown SLC,Backpack,6/16/2026,5,Returned Clean,No,No
+RNT-1006,Sandy,Road Bike,3/13/2026,1,Returned Damaged,No,No
+RNT-1007,Downtown SLC,Backpack,4/19/2026,3,Returned Clean,No,No
+RNT-1008,Sandy,Road Bike,2/25/2026,3,Returned Clean,No,No
+RNT-1009,Downtown SLC,Mountain Bike,4/8/2026,1,Returned Clean,No,No
+RNT-1010,Sandy,Skis,3/30/2026,5,Returned Clean,Yes,No
+RNT-1011,Sandy,Skis,1/12/2026,4,Returned Clean,No,No
+RNT-1012,Park City,Mountain Bike,4/7/2026,1,Returned Clean,No,No
+RNT-1013,Park City,Paddleboard,6/10/2026,5,Returned Clean,No,No
+RNT-1014,Sandy,Tent,2/19/2026,1,Returned Clean,Yes,No
+RNT-1015,Downtown SLC,Backpack,2/28/2026,3,Returned Clean,No,No
+RNT-1016,Downtown SLC,Skis,3/1/2026,1,Returned Clean,No,No
+RNT-1017,Sandy,Paddleboard,4/27/2026,3,Late Return,No,No
+RNT-1018,Downtown SLC,Paddleboard,4/1/2026,2,Returned Clean,No,No
+RNT-1019,Park City,Paddleboard,6/29/2026,1,Returned Clean,No,No
+RNT-1020,Park City,Backpack,2/13/2026,5,Returned Clean,No,No
+RNT-1021,Park City,Road Bike,2/11/2026,4,Returned Clean,No,No
+RNT-1022,Sandy,Paddleboard,6/13/2026,5,Returned Clean,No,No
+RNT-1023,Downtown SLC,Backpack,3/25/2026,1,Returned Clean,No,No
+RNT-1024,Downtown SLC,Skis,1/9/2026,3,Returned Clean,No,No
+RNT-1025,Sandy,Paddleboard,1/17/2026,2,Late Return,No,No
+RNT-1026,Park City,Backpack,3/22/2026,2,Late Return,No,No
+RNT-1027,Park City,Kayak,4/12/2026,4,Returned Clean,No,No
+RNT-1028,Downtown SLC,Paddleboard,2/5/2026,2,Returned Clean,No,No
+RNT-1029,Park City,Tent,5/18/2026,3,Returned Clean,No,No
+RNT-1030,Park City,Tent,4/20/2026,5,Returned Clean,No,No
+RNT-1031,Sandy,Paddleboard,2/5/2026,5,Returned Damaged,No,Yes
+RNT-1032,Sandy,Mountain Bike,1/13/2026,1,Returned Clean,No,No
+RNT-1033,Downtown SLC,Backpack,2/10/2026,4,Returned Clean,No,No
+RNT-1034,Park City,Mountain Bike,4/9/2026,4,Returned Clean,No,No
+RNT-1035,Park City,Kayak,5/22/2026,1,Returned Damaged,No,No
+RNT-1036,Park City,Backpack,1/30/2026,5,Returned Clean,No,No
+RNT-1037,Sandy,Skis,1/29/2026,3,Returned Damaged,No,No
+RNT-1038,Sandy,Road Bike,3/9/2026,5,Returned Damaged,Yes,No
+RNT-1039,Downtown SLC,Tent,1/28/2026,3,Returned Clean,No,No
+RNT-1040,Park City,Tent,2/9/2026,3,Returned Damaged,No,No
+RNT-1041,Downtown SLC,Tent,5/16/2026,1,Returned Clean,No,No
+RNT-1042,Park City,Paddleboard,5/6/2026,1,Returned Clean,No,No
+RNT-1043,Downtown SLC,Paddleboard,3/20/2026,2,Returned Damaged,No,No
+RNT-1044,Downtown SLC,Road Bike,1/21/2026,1,Returned Damaged,No,No
+RNT-1045,Park City,Kayak,1/18/2026,5,Returned Clean,No,No
+RNT-1046,Downtown SLC,Road Bike,5/21/2026,2,Returned Damaged,No,No
+RNT-1047,Sandy,Tent,4/19/2026,2,Returned Damaged,No,No
+RNT-1048,Park City,Skis,6/26/2026,2,Returned Clean,No,No
+RNT-1049,Park City,Paddleboard,4/13/2026,3,Returned Clean,No,No
+RNT-1050,Sandy,Tent,4/26/2026,1,Returned Clean,No,No
+RNT-1051,Downtown SLC,Road Bike,1/17/2026,3,Returned Clean,No,No
+RNT-1052,Downtown SLC,Tent,5/22/2026,2,Late Return,No,No
+RNT-1053,Park City,Road Bike,1/2/2026,1,Returned Clean,No,No
+RNT-1054,Park City,Backpack,1/16/2026,2,Returned Clean,No,No
+RNT-1055,Downtown SLC,Mountain Bike,3/26/2026,1,Returned Clean,No,No
+RNT-1056,Park City,Road Bike,3/13/2026,4,Late Return,No,No
+RNT-1057,Downtown SLC,Tent,2/3/2026,5,Returned Clean,No,No
+RNT-1058,Park City,Kayak,5/2/2026,4,Returned Damaged,No,Yes
+RNT-1059,Downtown SLC,Mountain Bike,4/21/2026,3,Returned Damaged,No,Yes
+RNT-1060,Sandy,Kayak,1/14/2026,1,Returned Damaged,No,No
+RNT-1061,Downtown SLC,Kayak,3/28/2026,1,Returned Clean,No,No
+RNT-1062,Downtown SLC,Road Bike,2/18/2026,5,Returned Clean,No,No
+RNT-1063,Sandy,Road Bike,3/13/2026,4,Returned Damaged,No,No
+RNT-1064,Downtown SLC,Skis,1/20/2026,4,Returned Clean,No,No
+RNT-1065,Park City,Mountain Bike,1/13/2026,5,Returned Clean,No,No
+RNT-1066,Downtown SLC,Mountain Bike,3/2/2026,2,Returned Clean,No,No
+RNT-1067,Sandy,Kayak,5/4/2026,2,Late Return,No,No
+RNT-1068,Sandy,Mountain Bike,2/12/2026,4,Returned Clean,No,No
+RNT-1069,Downtown SLC,Kayak,3/9/2026,4,Returned Clean,No,No
+RNT-1070,Sandy,Kayak,6/28/2026,5,Late Return,No,No
+RNT-1071,Park City,Backpack,5/5/2026,2,Returned Clean,No,No
+RNT-1072,Downtown SLC,Paddleboard,2/25/2026,1,Returned Clean,Yes,No
+RNT-1073,Park City,Backpack,5/19/2026,1,Returned Clean,No,No
+RNT-1074,Park City,Paddleboard,1/15/2026,1,Returned Clean,No,No
+RNT-1075,Park City,Kayak,5/9/2026,5,Late Return,No,No
+RNT-1076,Downtown SLC,Mountain Bike,5/11/2026,1,Returned Clean,No,No
+RNT-1077,Downtown SLC,Mountain Bike,6/2/2026,1,Late Return,No,No
+RNT-1078,Park City,Skis,3/2/2026,4,Returned Clean,No,No
+RNT-1079,Downtown SLC,Tent,3/5/2026,5,Returned Clean,No,No
+RNT-1080,Park City,Mountain Bike,6/8/2026,1,Returned Clean,No,No
+RNT-1081,Sandy,Backpack,5/30/2026,5,Returned Clean,No,No
+RNT-1082,Park City,Paddleboard,3/8/2026,2,Returned Clean,No,No
+RNT-1083,Park City,Backpack,3/22/2026,2,Returned Clean,No,No
+RNT-1084,Sandy,Kayak,2/3/2026,3,Returned Clean,No,No
+RNT-1085,Sandy,Paddleboard,1/19/2026,1,Returned Clean,Yes,No
+RNT-1086,Sandy,Tent,5/25/2026,1,Returned Clean,No,No
+RNT-1087,Downtown SLC,Tent,2/24/2026,5,Returned Clean,No,No
+RNT-1088,Sandy,Road Bike,3/31/2026,1,Returned Clean,No,No
+RNT-1089,Downtown SLC,Paddleboard,3/14/2026,2,Late Return,No,No
+RNT-1090,Sandy,Skis,5/20/2026,3,Returned Clean,Yes,No
+RNT-1091,Park City,Skis,6/17/2026,5,Late Return,No,No
+RNT-1092,Downtown SLC,Backpack,5/22/2026,3,Returned Clean,No,No
+RNT-1093,Park City,Mountain Bike,2/4/2026,3,Returned Damaged,No,No
+RNT-1094,Downtown SLC,Mountain Bike,5/22/2026,2,Returned Clean,No,No
+RNT-1095,Sandy,Paddleboard,6/4/2026,2,Returned Clean,No,No
+RNT-1096,Park City,Paddleboard,2/22/2026,3,Late Return,No,No
+RNT-1097,Park City,Kayak,3/6/2026,1,Returned Clean,No,No
+RNT-1098,Downtown SLC,Backpack,3/12/2026,1,Returned Damaged,No,No
+RNT-1099,Downtown SLC,Paddleboard,6/13/2026,3,Returned Damaged,No,No
+RNT-1100,Downtown SLC,Backpack,4/24/2026,5,Returned Clean,No,No
+RNT-1101,Park City,Kayak,5/24/2026,1,Returned Clean,No,No
+RNT-1102,Downtown SLC,Mountain Bike,6/26/2026,2,Returned Clean,Yes,No
+RNT-1103,Park City,Mountain Bike,4/5/2026,5,Returned Clean,No,No
+RNT-1104,Park City,Road Bike,4/21/2026,2,Returned Clean,No,No
+RNT-1105,Downtown SLC,Paddleboard,4/4/2026,1,Returned Clean,No,No
+RNT-1106,Sandy,Road Bike,6/24/2026,2,Returned Clean,No,No
+RNT-1107,Park City,Mountain Bike,5/24/2026,4,Returned Damaged,No,No
+RNT-1108,Park City,Backpack,2/9/2026,2,Returned Clean,No,No
+RNT-1109,Downtown SLC,Skis,2/15/2026,4,Returned Clean,No,No
+RNT-1110,Downtown SLC,Road Bike,3/27/2026,4,Returned Clean,No,No
+RNT-1111,Park City,Skis,3/5/2026,3,Returned Clean,No,No
+RNT-1112,Downtown SLC,Skis,6/29/2026,1,Returned Clean,No,No
+RNT-1113,Sandy,Skis,1/10/2026,4,Late Return,No,No
+RNT-1114,Downtown SLC,Road Bike,4/28/2026,3,Returned Damaged,No,No
+RNT-1115,Sandy,Skis,2/28/2026,2,Returned Damaged,No,No
+RNT-1116,Downtown SLC,Backpack,2/19/2026,4,Returned Clean,No,No
+RNT-1117,Sandy,Paddleboard,1/18/2026,3,Returned Clean,No,No
+RNT-1118,Sandy,Backpack,5/11/2026,4,Returned Clean,Yes,No
+RNT-1119,Park City,Skis,5/18/2026,3,Returned Clean,No,No
+RNT-1120,Downtown SLC,Mountain Bike,3/8/2026,2,Late Return,No,No
+RNT-1121,Park City,Paddleboard,1/10/2026,1,Late Return,No,No
+RNT-1122,Park City,Kayak,3/30/2026,3,Returned Clean,No,No
+RNT-1123,Sandy,Tent,5/11/2026,1,Returned Clean,No,No
+RNT-1124,Sandy,Tent,2/18/2026,3,Late Return,No,No
+RNT-1125,Downtown SLC,Backpack,4/22/2026,1,Returned Clean,No,No
+RNT-1126,Park City,Skis,6/21/2026,2,Returned Damaged,No,No
+RNT-1127,Sandy,Kayak,1/18/2026,3,Returned Clean,No,No
+RNT-1128,Park City,Paddleboard,6/19/2026,1,Late Return,No,No
+RNT-1129,Park City,Paddleboard,5/10/2026,3,Returned Clean,No,No
+RNT-1130,Park City,Kayak,3/25/2026,4,Returned Clean,No,No
+RNT-1131,Park City,Paddleboard,5/22/2026,2,Returned Clean,No,No
+RNT-1132,Downtown SLC,Kayak,4/8/2026,2,Returned Damaged,No,No
+RNT-1133,Park City,Tent,3/19/2026,4,Returned Clean,No,No
+RNT-1134,Park City,Skis,1/1/2026,3,Returned Clean,No,No
+RNT-1135,Sandy,Road Bike,5/29/2026,5,Returned Damaged,No,No
+RNT-1136,Park City,Paddleboard,4/24/2026,2,Returned Damaged,No,No
+RNT-1137,Park City,Kayak,2/13/2026,1,Returned Clean,No,No
+RNT-1138,Sandy,Tent,6/8/2026,3,Returned Damaged,No,No
+RNT-1139,Downtown SLC,Skis,3/2/2026,3,Returned Damaged,No,No
+RNT-1140,Downtown SLC,Skis,1/7/2026,1,Returned Damaged,No,Yes
+RNT-1141,Downtown SLC,Kayak,6/6/2026,1,Returned Clean,No,No
+RNT-1142,Sandy,Kayak,6/11/2026,5,Returned Clean,Yes,No
+RNT-1143,Downtown SLC,Backpack,6/28/2026,4,Returned Clean,No,No
+RNT-1144,Sandy,Kayak,3/4/2026,2,Returned Clean,No,No
+RNT-1145,Park City,Backpack,1/2/2026,1,Returned Clean,Yes,No
+RNT-1146,Sandy,Road Bike,6/28/2026,5,Returned Damaged,No,Yes
+RNT-1147,Sandy,Mountain Bike,5/23/2026,2,Returned Clean,No,No
+RNT-1148,Downtown SLC,Kayak,4/29/2026,5,Returned Damaged,No,Yes
+RNT-1149,Park City,Tent,3/23/2026,4,Returned Clean,No,No
+RNT-1150,Park City,Skis,5/10/2026,4,Returned Clean,No,No
+RNT-1151,Park City,Kayak,2/10/2026,4,Returned Clean,No,No
+RNT-1152,Sandy,Paddleboard,6/13/2026,3,Returned Damaged,No,No
+RNT-1153,Park City,Kayak,6/10/2026,2,Returned Clean,No,No
+RNT-1154,Sandy,Kayak,3/15/2026,2,Returned Damaged,No,Yes
+RNT-1155,Sandy,Paddleboard,3/23/2026,5,Returned Clean,Yes,No
+RNT-1156,Downtown SLC,Road Bike,2/8/2026,2,Returned Clean,No,No
+RNT-1157,Sandy,Backpack,2/24/2026,1,Returned Damaged,No,Yes
+RNT-1158,Sandy,Kayak,3/26/2026,5,Returned Clean,No,No
+RNT-1159,Sandy,Kayak,1/16/2026,2,Returned Clean,No,No
+RNT-1160,Sandy,Kayak,5/30/2026,1,Returned Clean,No,No
+RNT-1161,Park City,Kayak,5/3/2026,1,Returned Clean,No,No
+RNT-1162,Sandy,Paddleboard,4/10/2026,4,Late Return,No,No
+RNT-1163,Park City,Backpack,5/20/2026,5,Returned Clean,No,No
+RNT-1164,Downtown SLC,Kayak,2/26/2026,3,Returned Clean,No,No
+RNT-1165,Sandy,Kayak,1/8/2026,4,Returned Clean,No,No
+RNT-1166,Sandy,Backpack,6/23/2026,4,Returned Clean,Yes,No
+RNT-1167,Park City,Road Bike,4/30/2026,2,Returned Clean,Yes,No
+RNT-1168,Park City,Tent,4/11/2026,5,Returned Damaged,No,Yes
+RNT-1169,Park City,Backpack,1/7/2026,1,Returned Clean,No,No
+RNT-1170,Park City,Kayak,2/4/2026,4,Returned Clean,No,No
+RNT-1171,Downtown SLC,Mountain Bike,3/8/2026,4,Returned Clean,No,No
+RNT-1172,Sandy,Road Bike,4/27/2026,3,Returned Clean,No,No
+RNT-1173,Sandy,Skis,4/8/2026,3,Returned Clean,Yes,No
+RNT-1174,Sandy,Paddleboard,1/21/2026,4,Returned Clean,No,No
+RNT-1175,Downtown SLC,Backpack,5/19/2026,1,Returned Clean,No,No
+RNT-1176,Sandy,Road Bike,6/16/2026,1,Returned Clean,No,No
+RNT-1177,Park City,Mountain Bike,1/8/2026,2,Returned Clean,No,No
+RNT-1178,Downtown SLC,Skis,1/6/2026,5,Returned Clean,No,No
+RNT-1179,Downtown SLC,Road Bike,2/2/2026,4,Late Return,No,No
+RNT-1180,Park City,Mountain Bike,5/25/2026,2,Returned Clean,No,No
+RNT-1181,Sandy,Backpack,3/7/2026,3,Returned Clean,No,No
+RNT-1182,Downtown SLC,Tent,6/5/2026,1,Late Return,No,No
+RNT-1183,Downtown SLC,Paddleboard,1/28/2026,5,Late Return,No,No
+RNT-1184,Downtown SLC,Paddleboard,5/28/2026,4,Returned Clean,No,No
+RNT-1185,Sandy,Backpack,2/20/2026,1,Returned Clean,Yes,No
+RNT-1186,Park City,Backpack,6/10/2026,2,Returned Clean,No,No
+RNT-1187,Downtown SLC,Backpack,3/19/2026,5,Returned Clean,No,No
+RNT-1188,Downtown SLC,Skis,1/11/2026,3,Returned Damaged,Yes,No
+RNT-1189,Park City,Kayak,1/18/2026,5,Returned Damaged,No,No
+RNT-1190,Park City,Paddleboard,1/4/2026,4,Returned Clean,No,No
+RNT-1191,Sandy,Mountain Bike,4/21/2026,3,Returned Clean,No,No
+RNT-1192,Park City,Skis,2/9/2026,4,Returned Damaged,No,No
+RNT-1193,Downtown SLC,Backpack,5/14/2026,3,Returned Clean,No,No
+RNT-1194,Park City,Skis,5/4/2026,4,Returned Damaged,No,No
+RNT-1195,Sandy,Skis,6/1/2026,3,Late Return,No,No
+RNT-1196,Sandy,Skis,3/4/2026,1,Returned Clean,No,No
+RNT-1197,Sandy,Kayak,3/4/2026,4,Returned Clean,No,No
+RNT-1198,Park City,Tent,3/28/2026,1,Returned Damaged,No,No
+RNT-1199,Sandy,Skis,5/5/2026,2,Returned Damaged,No,No
+RNT-1200,Sandy,Skis,3/8/2026,3,Returned Clean,No,No
+RNT-1201,Sandy,Tent,6/29/2026,3,Returned Clean,No,No
+RNT-1202,Park City,Mountain Bike,5/13/2026,2,Returned Clean,No,No
+RNT-1203,Downtown SLC,Road Bike,4/15/2026,4,Returned Clean,Yes,No
+RNT-1204,Park City,Skis,3/3/2026,4,Late Return,No,No
+RNT-1205,Park City,Backpack,5/6/2026,4,Returned Clean,No,No
+RNT-1206,Downtown SLC,Mountain Bike,3/17/2026,2,Late Return,No,No
+RNT-1207,Sandy,Backpack,3/4/2026,3,Returned Clean,No,No
+RNT-1208,Park City,Tent,4/5/2026,4,Returned Clean,No,No
+RNT-1209,Park City,Tent,3/30/2026,4,Returned Clean,No,No
+RNT-1210,Park City,Tent,6/29/2026,4,Returned Damaged,No,No
+RNT-1211,Sandy,Paddleboard,3/6/2026,2,Returned Clean,No,No
+RNT-1212,Downtown SLC,Backpack,2/19/2026,3,Returned Clean,No,No
+RNT-1213,Downtown SLC,Backpack,5/18/2026,2,Returned Clean,No,No
+RNT-1214,Downtown SLC,Road Bike,5/4/2026,3,Returned Clean,No,No
+RNT-1215,Park City,Tent,5/15/2026,5,Returned Clean,No,No
+RNT-1216,Sandy,Mountain Bike,2/19/2026,3,Returned Clean,Yes,No
+RNT-1217,Downtown SLC,Paddleboard,2/15/2026,3,Returned Clean,No,No
+RNT-1218,Downtown SLC,Backpack,5/17/2026,2,Returned Clean,No,No
+RNT-1219,Sandy,Mountain Bike,5/22/2026,3,Returned Damaged,Yes,No
+RNT-1220,Park City,Road Bike,6/13/2026,4,Returned Clean,No,No
+RNT-1221,Downtown SLC,Skis,1/4/2026,5,Returned Clean,No,No
+RNT-1222,Sandy,Kayak,3/29/2026,2,Returned Damaged,No,No
+RNT-1223,Downtown SLC,Paddleboard,5/3/2026,1,Late Return,No,No
+RNT-1224,Downtown SLC,Kayak,5/6/2026,1,Returned Clean,No,No
+RNT-1225,Park City,Backpack,2/8/2026,2,Returned Damaged,No,No
+RNT-1226,Park City,Paddleboard,1/22/2026,2,Returned Clean,No,No
+RNT-1227,Downtown SLC,Tent,4/17/2026,5,Returned Clean,No,No
+RNT-1228,Park City,Skis,6/8/2026,2,Returned Clean,No,No
+RNT-1229,Park City,Kayak,4/26/2026,4,Returned Clean,No,No
+RNT-1230,Sandy,Skis,5/31/2026,4,Returned Clean,No,No
+RNT-1231,Sandy,Tent,6/6/2026,1,Returned Damaged,No,No
+RNT-1232,Downtown SLC,Backpack,2/24/2026,3,Late Return,No,No
+RNT-1233,Park City,Mountain Bike,2/10/2026,2,Returned Clean,No,No
+RNT-1234,Downtown SLC,Tent,1/20/2026,2,Returned Clean,No,No
+RNT-1235,Downtown SLC,Kayak,4/26/2026,5,Returned Clean,No,No
+RNT-1236,Sandy,Paddleboard,1/9/2026,2,Returned Clean,No,No
+RNT-1237,Sandy,Backpack,3/14/2026,4,Returned Clean,No,No
+RNT-1238,Downtown SLC,Backpack,3/1/2026,3,Returned Clean,No,No
+RNT-1239,Park City,Tent,6/19/2026,2,Late Return,No,No
+RNT-1240,Sandy,Mountain Bike,5/20/2026,2,Returned Clean,No,No
+RNT-1241,Park City,Road Bike,3/10/2026,2,Returned Clean,No,No
+RNT-1242,Downtown SLC,Mountain Bike,2/12/2026,3,Returned Clean,No,No
+RNT-1243,Park City,Backpack,5/26/2026,3,Returned Clean,No,No
+RNT-1244,Sandy,Mountain Bike,4/30/2026,3,Late Return,No,No
+RNT-1245,Park City,Kayak,3/11/2026,5,Returned Clean,No,No
+RNT-1246,Park City,Kayak,4/23/2026,1,Returned Clean,No,No
+RNT-1247,Park City,Mountain Bike,4/21/2026,3,Returned Clean,No,No
+RNT-1248,Park City,Paddleboard,1/7/2026,1,Returned Clean,No,No
+RNT-1249,Downtown SLC,Backpack,5/28/2026,5,Late Return,No,No
+RNT-1250,Downtown SLC,Skis,6/22/2026,3,Returned Clean,No,No
+RNT-1251,Park City,Mountain Bike,2/14/2026,4,Returned Clean,No,No
+RNT-1252,Park City,Backpack,4/24/2026,3,Returned Clean,No,No
+RNT-1253,Downtown SLC,Tent,4/22/2026,4,Late Return,No,No
+RNT-1254,Downtown SLC,Kayak,3/31/2026,4,Late Return,No,No
+RNT-1255,Sandy,Paddleboard,6/21/2026,1,Returned Clean,No,No
+RNT-1256,Downtown SLC,Paddleboard,4/16/2026,4,Late Return,No,No
+RNT-1257,Sandy,Backpack,4/13/2026,5,Returned Clean,Yes,No
+RNT-1258,Downtown SLC,Kayak,1/23/2026,3,Returned Clean,No,No
+RNT-1259,Sandy,Paddleboard,1/30/2026,4,Late Return,No,No
+RNT-1260,Park City,Skis,1/1/2026,5,Returned Clean,No,No
+RNT-1261,Sandy,Kayak,1/14/2026,2,Late Return,No,No
+RNT-1262,Park City,Paddleboard,5/8/2026,4,Returned Damaged,No,No
+RNT-1263,Downtown SLC,Road Bike,3/10/2026,5,Returned Clean,No,No
+RNT-1264,Downtown SLC,Paddleboard,4/23/2026,4,Returned Clean,No,No
+RNT-1265,Downtown SLC,Mountain Bike,6/5/2026,2,Returned Damaged,No,No
+RNT-1266,Park City,Road Bike,3/21/2026,5,Late Return,No,No
+RNT-1267,Downtown SLC,Tent,2/27/2026,1,Returned Damaged,No,No
+RNT-1268,Sandy,Mountain Bike,2/9/2026,4,Returned Damaged,No,No
+RNT-1269,Park City,Paddleboard,5/11/2026,3,Returned Clean,No,No
+RNT-1270,Sandy,Skis,5/4/2026,4,Late Return,No,No
+RNT-1271,Downtown SLC,Kayak,5/22/2026,2,Returned Clean,No,No
+RNT-1272,Sandy,Road Bike,6/3/2026,5,Returned Clean,No,No
+RNT-1273,Park City,Road Bike,1/18/2026,3,Returned Clean,No,No
+RNT-1274,Sandy,Paddleboard,5/10/2026,3,Returned Clean,No,No
+RNT-1275,Downtown SLC,Paddleboard,3/18/2026,5,Returned Clean,No,No
+RNT-1276,Park City,Backpack,5/6/2026,2,Returned Clean,No,No
+RNT-1277,Sandy,Tent,3/27/2026,5,Returned Damaged,No,No
+RNT-1278,Park City,Kayak,4/27/2026,3,Returned Clean,Yes,No
+RNT-1279,Downtown SLC,Backpack,4/9/2026,2,Returned Damaged,No,Yes
+RNT-1280,Sandy,Mountain Bike,5/2/2026,4,Returned Damaged,No,No
+RNT-1281,Sandy,Backpack,6/16/2026,2,Returned Clean,Yes,No
+RNT-1282,Sandy,Mountain Bike,2/2/2026,5,Returned Clean,No,No
+RNT-1283,Park City,Paddleboard,1/26/2026,4,Returned Clean,No,No
+RNT-1284,Downtown SLC,Tent,4/27/2026,1,Late Return,No,No
+RNT-1285,Park City,Road Bike,4/15/2026,2,Returned Clean,No,No
+RNT-1286,Downtown SLC,Kayak,3/9/2026,3,Returned Clean,No,No
+RNT-1287,Park City,Backpack,1/21/2026,3,Returned Damaged,No,No
+RNT-1288,Park City,Skis,5/17/2026,4,Returned Clean,No,No
+RNT-1289,Sandy,Backpack,5/5/2026,5,Returned Clean,No,No
+RNT-1290,Downtown SLC,Tent,1/18/2026,2,Returned Clean,No,No
+RNT-1291,Park City,Backpack,3/15/2026,2,Returned Clean,No,No
+RNT-1292,Park City,Mountain Bike,4/22/2026,1,Returned Clean,No,No
+RNT-1293,Park City,Backpack,1/26/2026,4,Returned Clean,No,No
+RNT-1294,Downtown SLC,Backpack,3/18/2026,1,Returned Clean,No,No
+RNT-1295,Downtown SLC,Paddleboard,1/15/2026,3,Returned Clean,No,No
+RNT-1296,Sandy,Paddleboard,4/21/2026,2,Returned Clean,No,No
+RNT-1297,Downtown SLC,Tent,6/24/2026,2,Returned Damaged,No,No
+RNT-1298,Downtown SLC,Road Bike,1/21/2026,5,Returned Clean,No,No
+RNT-1299,Sandy,Tent,6/24/2026,2,Returned Clean,Yes,No
+RNT-1300,Sandy,Tent,2/6/2026,2,Returned Clean,No,No
+RNT-1301,Sandy,Backpack,3/7/2026,4,Returned Clean,Yes,No
+RNT-1302,Sandy,Backpack,1/3/2026,4,Returned Clean,No,No
+RNT-1303,Sandy,Backpack,5/20/2026,2,Returned Clean,No,No
+RNT-1304,Downtown SLC,Kayak,3/30/2026,5,Returned Clean,No,No
+RNT-1305,Sandy,Backpack,4/19/2026,3,Returned Clean,No,No
+RNT-1306,Sandy,Skis,3/19/2026,2,Returned Clean,Yes,No
+RNT-1307,Sandy,Skis,3/2/2026,4,Returned Damaged,No,No
+RNT-1308,Park City,Paddleboard,5/28/2026,3,Returned Clean,No,No
+RNT-1309,Park City,Paddleboard,6/18/2026,4,Returned Damaged,No,Yes
+RNT-1310,Sandy,Mountain Bike,5/25/2026,1,Returned Clean,No,No
+RNT-1311,Park City,Backpack,5/8/2026,3,Returned Clean,No,No
+RNT-1312,Downtown SLC,Tent,4/1/2026,2,Returned Clean,No,No
+RNT-1313,Park City,Road Bike,6/8/2026,3,Returned Clean,No,No
+RNT-1314,Park City,Skis,6/18/2026,2,Returned Clean,No,No
+RNT-1315,Park City,Mountain Bike,6/15/2026,1,Returned Damaged,No,No
+RNT-1316,Sandy,Skis,4/23/2026,1,Returned Clean,No,No
+RNT-1317,Park City,Paddleboard,2/3/2026,1,Returned Clean,No,No
+RNT-1318,Sandy,Paddleboard,4/17/2026,2,Returned Clean,No,No
+RNT-1319,Downtown SLC,Road Bike,5/19/2026,3,Returned Clean,No,No
+RNT-1320,Park City,Tent,3/11/2026,2,Returned Clean,No,No
+RNT-1321,Sandy,Skis,5/4/2026,3,Returned Clean,No,No
+RNT-1322,Park City,Skis,3/28/2026,1,Returned Clean,No,No
+RNT-1323,Sandy,Mountain Bike,2/6/2026,2,Returned Clean,No,No
+RNT-1324,Park City,Backpack,4/12/2026,5,Returned Damaged,No,No
+RNT-1325,Sandy,Mountain Bike,4/12/2026,1,Returned Clean,No,No
+RNT-1326,Sandy,Tent,2/1/2026,4,Returned Clean,No,No
+RNT-1327,Sandy,Backpack,6/22/2026,3,Returned Clean,Yes,No
+RNT-1328,Park City,Kayak,6/13/2026,3,Returned Clean,No,No
+RNT-1329,Downtown SLC,Backpack,3/1/2026,4,Returned Clean,No,No
+RNT-1330,Downtown SLC,Tent,5/24/2026,3,Returned Clean,No,No
+RNT-1331,Park City,Road Bike,6/15/2026,1,Returned Clean,No,No
+RNT-1332,Park City,Skis,4/29/2026,3,Returned Clean,No,No
+RNT-1333,Park City,Kayak,1/30/2026,2,Returned Clean,No,No
+RNT-1334,Downtown SLC,Mountain Bike,3/19/2026,4,Returned Clean,No,No
+RNT-1335,Downtown SLC,Mountain Bike,3/2/2026,5,Returned Clean,No,No
+RNT-1336,Downtown SLC,Kayak,4/27/2026,3,Returned Clean,No,No
+RNT-1337,Park City,Backpack,6/28/2026,5,Returned Clean,No,No
+RNT-1338,Sandy,Tent,2/9/2026,4,Returned Clean,No,No
+RNT-1339,Park City,Mountain Bike,5/6/2026,5,Late Return,No,No
+RNT-1340,Sandy,Paddleboard,4/5/2026,2,Returned Damaged,No,Yes
+RNT-1341,Sandy,Kayak,3/2/2026,3,Returned Clean,No,No
+RNT-1342,Downtown SLC,Backpack,4/5/2026,5,Late Return,No,No
+RNT-1343,Park City,Paddleboard,1/16/2026,4,Returned Clean,No,No
+RNT-1344,Sandy,Road Bike,4/27/2026,1,Returned Damaged,No,No
+RNT-1345,Park City,Road Bike,6/14/2026,5,Returned Clean,No,No
+RNT-1346,Downtown SLC,Mountain Bike,3/27/2026,2,Returned Clean,No,No
+RNT-1347,Downtown SLC,Skis,5/25/2026,2,Returned Clean,No,No
+RNT-1348,Downtown SLC,Skis,5/22/2026,2,Returned Clean,No,No
+RNT-1349,Park City,Road Bike,3/1/2026,3,Returned Clean,No,No
+RNT-1350,Downtown SLC,Skis,6/2/2026,1,Returned Clean,No,No
+RNT-1351,Sandy,Skis,2/7/2026,2,Returned Clean,Yes,No
+RNT-1352,Park City,Paddleboard,2/14/2026,1,Returned Clean,No,No
+RNT-1353,Park City,Skis,1/7/2026,2,Returned Clean,No,No
+RNT-1354,Downtown SLC,Paddleboard,3/2/2026,5,Returned Clean,No,No
+RNT-1355,Sandy,Mountain Bike,1/14/2026,2,Returned Damaged,No,Yes
+RNT-1356,Park City,Kayak,5/15/2026,1,Returned Clean,No,No
+RNT-1357,Park City,Mountain Bike,5/2/2026,4,Returned Clean,No,No
+RNT-1358,Sandy,Tent,4/26/2026,5,Returned Damaged,No,No
+RNT-1359,Downtown SLC,Tent,1/12/2026,5,Returned Clean,No,No
+RNT-1360,Sandy,Kayak,6/14/2026,1,Late Return,No,No
+RNT-1361,Downtown SLC,Kayak,4/13/2026,4,Returned Clean,No,No
+RNT-1362,Park City,Mountain Bike,5/6/2026,4,Returned Clean,No,No
+RNT-1363,Downtown SLC,Mountain Bike,3/24/2026,5,Returned Clean,No,No
+RNT-1364,Downtown SLC,Mountain Bike,2/2/2026,3,Returned Clean,No,No
+RNT-1365,Park City,Backpack,5/30/2026,5,Returned Clean,No,No
+RNT-1366,Park City,Paddleboard,4/8/2026,5,Returned Clean,No,No
+RNT-1367,Park City,Paddleboard,4/27/2026,5,Returned Clean,No,No
+RNT-1368,Park City,Kayak,1/26/2026,1,Returned Clean,No,No
+RNT-1369,Park City,Backpack,5/22/2026,2,Returned Clean,No,No
+RNT-1370,Sandy,Kayak,2/28/2026,4,Returned Clean,No,No
+RNT-1371,Sandy,Skis,4/17/2026,1,Returned Damaged,No,No
+RNT-1372,Sandy,Kayak,3/22/2026,3,Returned Clean,No,No
+RNT-1373,Sandy,Road Bike,6/25/2026,4,Returned Clean,No,No
+RNT-1374,Downtown SLC,Mountain Bike,1/22/2026,1,Late Return,No,No
+RNT-1375,Sandy,Mountain Bike,4/6/2026,2,Returned Clean,No,No
+RNT-1376,Park City,Mountain Bike,5/31/2026,5,Returned Clean,No,No
+RNT-1377,Park City,Paddleboard,6/21/2026,1,Returned Clean,No,No
+RNT-1378,Sandy,Paddleboard,6/20/2026,4,Returned Clean,No,No
+RNT-1379,Park City,Mountain Bike,6/3/2026,3,Returned Damaged,No,No
+RNT-1380,Sandy,Mountain Bike,5/28/2026,5,Returned Clean,No,No
+RNT-1381,Downtown SLC,Road Bike,6/18/2026,4,Returned Clean,No,No
+RNT-1382,Downtown SLC,Skis,1/28/2026,3,Returned Clean,No,No
+RNT-1383,Park City,Paddleboard,3/13/2026,5,Returned Damaged,No,Yes
+RNT-1384,Downtown SLC,Skis,4/20/2026,5,Returned Clean,No,No
+RNT-1385,Park City,Tent,6/22/2026,5,Returned Clean,No,No
+RNT-1386,Downtown SLC,Tent,6/18/2026,3,Returned Clean,No,No
+RNT-1387,Downtown SLC,Road Bike,3/21/2026,3,Returned Damaged,No,Yes
+RNT-1388,Sandy,Mountain Bike,2/16/2026,2,Returned Clean,No,No
+RNT-1389,Park City,Backpack,2/6/2026,1,Returned Damaged,No,No
+RNT-1390,Downtown SLC,Backpack,5/16/2026,2,Returned Clean,No,No
+RNT-1391,Sandy,Kayak,4/27/2026,3,Returned Clean,No,No
+RNT-1392,Downtown SLC,Paddleboard,3/21/2026,3,Returned Clean,No,No
+RNT-1393,Park City,Tent,1/22/2026,1,Returned Clean,No,No
+RNT-1394,Downtown SLC,Road Bike,6/8/2026,1,Returned Clean,No,No
+RNT-1395,Park City,Mountain Bike,3/11/2026,4,Returned Clean,No,No
+RNT-1396,Park City,Kayak,5/5/2026,5,Returned Clean,No,No
+RNT-1397,Sandy,Kayak,3/11/2026,2,Returned Clean,No,No
+RNT-1398,Park City,Mountain Bike,3/30/2026,4,Late Return,No,No
+RNT-1399,Downtown SLC,Paddleboard,6/23/2026,5,Returned Clean,No,No
+RNT-1400,Sandy,Tent,1/12/2026,2,Returned Damaged,No,No
+RNT-1401,Sandy,Tent,1/15/2026,1,Returned Clean,No,No
+RNT-1402,Downtown SLC,Paddleboard,2/24/2026,2,Returned Clean,No,No
+RNT-1403,Sandy,Paddleboard,3/25/2026,1,Late Return,No,No
+RNT-1404,Downtown SLC,Kayak,4/21/2026,2,Returned Clean,No,No
+RNT-1405,Downtown SLC,Kayak,5/17/2026,2,Late Return,No,No
+RNT-1406,Park City,Tent,6/21/2026,3,Returned Clean,No,No
+RNT-1407,Downtown SLC,Kayak,1/11/2026,4,Returned Damaged,No,No
+RNT-1408,Downtown SLC,Kayak,1/20/2026,3,Returned Clean,No,No
+RNT-1409,Park City,Kayak,5/27/2026,4,Returned Clean,No,No
+RNT-1410,Park City,Backpack,1/30/2026,4,Returned Damaged,Yes,No
+RNT-1411,Downtown SLC,Paddleboard,2/13/2026,5,Returned Clean,No,No
+RNT-1412,Sandy,Skis,6/26/2026,3,Returned Clean,No,No
+RNT-1413,Downtown SLC,Kayak,1/28/2026,2,Returned Clean,No,No
+RNT-1414,Sandy,Tent,1/21/2026,4,Returned Damaged,No,No
+RNT-1415,Sandy,Backpack,3/28/2026,2,Returned Clean,No,No
+RNT-1416,Sandy,Skis,2/13/2026,1,Returned Clean,No,No
+RNT-1417,Park City,Backpack,1/30/2026,5,Returned Clean,No,No
+RNT-1418,Park City,Road Bike,3/31/2026,3,Late Return,No,No
+RNT-1419,Park City,Skis,6/15/2026,2,Returned Clean,No,No
+RNT-1420,Downtown SLC,Mountain Bike,2/7/2026,3,Returned Clean,No,No
+RNT-1421,Downtown SLC,Road Bike,6/4/2026,2,Returned Clean,No,No
+RNT-1422,Park City,Mountain Bike,2/15/2026,4,Returned Clean,No,No
+RNT-1423,Sandy,Skis,5/25/2026,5,Returned Clean,No,No
+RNT-1424,Sandy,Backpack,5/25/2026,5,Returned Clean,No,No
+RNT-1425,Sandy,Skis,6/10/2026,3,Returned Clean,No,No
+RNT-1426,Downtown SLC,Kayak,1/18/2026,4,Returned Clean,No,No
+RNT-1427,Sandy,Backpack,3/19/2026,3,Returned Clean,No,No
+RNT-1428,Park City,Mountain Bike,4/1/2026,5,Returned Clean,No,No
+RNT-1429,Downtown SLC,Paddleboard,4/29/2026,4,Returned Clean,No,No
+RNT-1430,Downtown SLC,Mountain Bike,3/15/2026,1,Returned Damaged,No,No
+RNT-1431,Park City,Skis,1/24/2026,5,Returned Clean,No,No
+RNT-1432,Park City,Tent,4/9/2026,4,Returned Clean,No,No
+RNT-1433,Park City,Tent,1/11/2026,4,Returned Clean,No,No
+RNT-1434,Park City,Backpack,6/4/2026,4,Returned Damaged,No,Yes
+RNT-1435,Park City,Road Bike,1/16/2026,4,Returned Clean,No,No
+RNT-1436,Downtown SLC,Skis,3/29/2026,1,Returned Clean,No,No
+RNT-1437,Park City,Backpack,2/14/2026,1,Returned Clean,No,No
+RNT-1438,Downtown SLC,Backpack,4/23/2026,5,Returned Damaged,No,No
+RNT-1439,Park City,Tent,2/10/2026,3,Returned Clean,No,No
+RNT-1440,Sandy,Paddleboard,4/10/2026,4,Returned Clean,No,No
+RNT-1441,Sandy,Backpack,6/3/2026,1,Returned Clean,Yes,No
+RNT-1442,Park City,Backpack,3/26/2026,1,Returned Damaged,No,No
+RNT-1443,Park City,Backpack,4/9/2026,3,Returned Clean,No,No
+RNT-1444,Sandy,Backpack,6/18/2026,5,Returned Clean,No,No
+RNT-1445,Downtown SLC,Paddleboard,6/19/2026,2,Returned Damaged,No,Yes
+RNT-1446,Sandy,Paddleboard,6/28/2026,4,Returned Damaged,No,No
+RNT-1447,Downtown SLC,Tent,1/22/2026,3,Returned Clean,No,No
+RNT-1448,Park City,Kayak,6/14/2026,3,Returned Clean,No,No
+RNT-1449,Downtown SLC,Backpack,6/29/2026,5,Returned Clean,No,No
+RNT-1450,Downtown SLC,Backpack,6/21/2026,4,Returned Clean,Yes,No
+RNT-1451,Park City,Paddleboard,1/5/2026,3,Returned Clean,No,No
+RNT-1452,Sandy,Road Bike,2/24/2026,3,Returned Clean,No,No
+RNT-1453,Sandy,Road Bike,2/5/2026,2,Returned Damaged,No,Yes
+RNT-1454,Downtown SLC,Paddleboard,1/26/2026,5,Returned Clean,No,No
+RNT-1455,Park City,Skis,5/15/2026,1,Returned Clean,No,No
+RNT-1456,Park City,Paddleboard,6/8/2026,2,Returned Clean,No,No
+RNT-1457,Park City,Kayak,2/9/2026,2,Returned Clean,No,No
+RNT-1458,Downtown SLC,Skis,6/27/2026,5,Returned Clean,No,No
+RNT-1459,Downtown SLC,Backpack,4/16/2026,3,Returned Damaged,No,No
+RNT-1460,Park City,Backpack,4/24/2026,5,Returned Damaged,No,Yes
+RNT-1461,Sandy,Skis,4/25/2026,2,Returned Damaged,No,No
+RNT-1462,Park City,Road Bike,3/21/2026,4,Returned Clean,Yes,No
+RNT-1463,Downtown SLC,Paddleboard,6/23/2026,5,Returned Clean,No,No
+RNT-1464,Sandy,Kayak,3/14/2026,4,Returned Clean,No,No
+RNT-1465,Park City,Tent,4/18/2026,2,Returned Clean,No,No
+RNT-1466,Downtown SLC,Skis,6/4/2026,2,Late Return,No,No
+RNT-1467,Sandy,Mountain Bike,6/14/2026,4,Returned Clean,No,No
+RNT-1468,Sandy,Tent,1/27/2026,5,Returned Clean,No,No
+RNT-1469,Downtown SLC,Paddleboard,1/22/2026,2,Returned Clean,No,No
+RNT-1470,Sandy,Kayak,5/12/2026,2,Returned Clean,No,No
+RNT-1471,Sandy,Mountain Bike,2/26/2026,4,Returned Clean,No,No
+RNT-1472,Sandy,Mountain Bike,4/17/2026,1,Returned Clean,Yes,No
+RNT-1473,Sandy,Tent,4/6/2026,2,Returned Clean,No,No
+RNT-1474,Sandy,Mountain Bike,1/8/2026,3,Returned Damaged,No,No
+RNT-1475,Downtown SLC,Skis,6/16/2026,3,Returned Clean,No,No
+RNT-1476,Downtown SLC,Road Bike,1/10/2026,3,Returned Clean,No,No
+RNT-1477,Sandy,Backpack,2/5/2026,4,Returned Clean,No,No
+RNT-1478,Sandy,Tent,1/2/2026,1,Returned Clean,Yes,No
+RNT-1479,Downtown SLC,Paddleboard,2/25/2026,2,Returned Clean,No,No
+RNT-1480,Park City,Backpack,6/5/2026,5,Returned Clean,No,No
+RNT-1481,Sandy,Mountain Bike,3/15/2026,2,Returned Clean,No,No
+RNT-1482,Sandy,Mountain Bike,1/13/2026,2,Returned Clean,No,No
+RNT-1483,Sandy,Backpack,4/28/2026,1,Returned Damaged,No,No
+RNT-1484,Downtown SLC,Skis,5/8/2026,5,Returned Clean,No,No
+RNT-1485,Park City,Mountain Bike,6/11/2026,5,Returned Clean,No,No
+RNT-1486,Park City,Road Bike,3/16/2026,4,Returned Damaged,No,No
+RNT-1487,Downtown SLC,Tent,4/1/2026,2,Returned Clean,No,No
+RNT-1488,Park City,Kayak,2/17/2026,1,Returned Clean,No,No
+RNT-1489,Park City,Paddleboard,1/18/2026,5,Returned Clean,No,No
+RNT-1490,Park City,Tent,5/10/2026,5,Returned Clean,No,No
+RNT-1491,Downtown SLC,Kayak,5/1/2026,1,Returned Clean,No,No
+RNT-1492,Park City,Kayak,3/6/2026,1,Returned Damaged,No,No
+RNT-1493,Sandy,Skis,1/18/2026,3,Returned Clean,No,No
+RNT-1494,Downtown SLC,Backpack,6/18/2026,1,Returned Clean,No,No
+RNT-1495,Park City,Backpack,2/4/2026,1,Returned Damaged,No,No
+RNT-1496,Sandy,Tent,3/28/2026,2,Returned Clean,No,No
+RNT-1497,Park City,Kayak,6/28/2026,4,Returned Clean,No,No
+RNT-1498,Park City,Road Bike,2/4/2026,1,Late Return,No,No
+RNT-1499,Park City,Skis,4/28/2026,1,Late Return,No,No
