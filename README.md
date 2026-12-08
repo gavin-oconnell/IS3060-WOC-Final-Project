@@ -18,7 +18,7 @@ WOC runs rentals and repairs at each store in a separate spreadsheet, with repai
 
 ## Final presentation
 
-[Salient Solutions – WOC Digital Transformation (slide deck)](https://claude.ai/artifact/TgQAG8vdJ9diy7LMfqkVjR): 13 slides, about 10 minutes, presented live in class. A PDF copy will be added to a `Presentation` folder once the deck is final.
+[Salient Solutions – WOC Digital Transformation (slide deck)](https://claude.ai/artifact/TgQAG8vdJ9diy7LMfqkVjR): 13 slides, about 10 minutes, presented live in class. PDF copy: [Presentation/Salient-Solutions-WOC-Final-Presentation.pdf](Presentation/Salient-Solutions-WOC-Final-Presentation.pdf).
 
 ## Repository contents
 
@@ -34,6 +34,7 @@ The six Track A milestones come from the course's Track A page. The professor's 
 | AI / CRM opportunity | [Lab08-AI-Social-Media-Assistant](Lab08-AI-Social-Media-Assistant) | Lab 8: AI Social Media Assistant | Information system design for an AI assistant, with a human approval gate and a feedback loop | Drafts consistent replies to WOC customers across phone, email and Instagram, with staff approval |
 | Cybersecurity & governance | [Lab09-Cyber-Risk](Lab09-Cyber-Risk) | Lab 9: Cybersecurity Crisis Investigation | Evidence register, incident timeline, AI verification log and board decision memo | Basis for the deck's three risks and controls (access offboarding, data exposure, AI errors) |
 | AI strategy & implementation | [Lab10-AI-Strategy-Outsourcing](Lab10-AI-Strategy-Outsourcing) | Lab 10: AI Strategy and Outsourcing Decision | Teachable Machine proof of concept (5 of 7 test photos correct), hybrid sourcing recommendation, 90-day pilot plan and KPIs | AI photo intake pilot, plus the phased roadmap and success measures |
+| Final presentation | [Presentation](Presentation) | Executive consulting presentation | `Salient-Solutions-WOC-Final-Presentation.pdf` (13 slides) | The recommendation, built from the labs above |
 
 ## Project timeline
 
